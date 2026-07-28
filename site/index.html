@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="GridKin is a private, local-first activity heatmap for Windows."
+    />
+    <meta name="theme-color" content="#181c1f" />
+    <meta property="og:title" content="GridKin — see the year, shape the day" />
+    <meta
+      property="og:description"
+      content="A calm, local-first activity heatmap that lives on your Windows desktop."
+    />
+    <meta
+      property="og:image"
+      content="https://artmoreno.github.io/gridkin/assets/gridkin-preview.svg"
+    />
+    <meta property="og:type" content="website" />
+    <title>GridKin — local-first activity heatmaps</title>
+    <link rel="icon" type="image/png" href="assets/gridkin-mark.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="wordmark" href="#" aria-label="GridKin home">
+        <img src="assets/gridkin-mark.png" alt="" />
+        <span>GRIDKIN</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#integrations">Integrations</a>
+        <a href="https://github.com/ArtMoreno/gridkin">GitHub</a>
+        <a class="nav-download" href="https://github.com/ArtMoreno/gridkin/releases/latest">Download</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><i></i> Private by design · open by default</div>
+        <h1>See the year.<br /><span>Shape the day.</span></h1>
+        <p>
+          A calm, local-first activity heatmap for your Windows desktop.
+          Track the work, movement, and rituals that make a life.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/ArtMoreno/gridkin/releases/latest">
+            Download for Windows
+          </a>
+          <a class="button secondary" href="https://github.com/ArtMoreno/gridkin">
+            View source
+          </a>
+        </div>
+        <small>Free and open source · Windows 10+ · No account required</small>
+      </section>
+
+      <section class="preview" aria-label="GridKin product preview">
+        <div class="preview-glow"></div>
+        <img src="assets/gridkin-preview.svg" alt="GridKin showing three full-year activity heatmaps" />
+      </section>
+
+      <section class="principles" aria-label="Product principles">
+        <article>
+          <span>01</span>
+          <div>
+            <strong>One year, one glance</strong>
+            <p>Patterns become visible without dashboards or noise.</p>
+          </div>
+        </article>
+        <article>
+          <span>02</span>
+          <div>
+            <strong>Local stays local</strong>
+            <p>Your trackers and imported health summaries remain on your device.</p>
+          </div>
+        </article>
+        <article>
+          <span>03</span>
+          <div>
+            <strong>Yours to reshape</strong>
+            <p>Use it as-is, fork it, or build the provider you want.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <span>Built for quiet consistency</span>
+          <h2>Enough signal.<br />Almost no ceremony.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature feature-large">
+            <div class="mini-grid green" aria-hidden="true"></div>
+            <div>
+              <small>CONTRIBUTION LANGUAGE</small>
+              <h3>Every practice becomes a pattern.</h3>
+              <p>
+                Bring the clarity of a contribution graph to movement, deep work,
+                reading, sleep, or a tracker only you would invent.
+              </p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">⌁</div>
+            <small>DESKTOP NATIVE</small>
+            <h3>Present, not demanding.</h3>
+            <p>Always-on-top, compact mode, startup launch, and a small footprint.</p>
+          </article>
+          <article class="feature warm">
+            <div class="feature-icon">◇</div>
+            <small>FLEXIBLE GOALS</small>
+            <h3>Track the way you think.</h3>
+            <p>Boolean, number, duration, and rating inputs with practical goal rules.</p>
+          </article>
+          <article class="feature feature-wide">
+            <div>
+              <small>LOCAL-FIRST</small>
+              <h3>No GridKin cloud. No telemetry. No ads.</h3>
+            </div>
+            <p>
+              SQLite stores your records locally. Windows Credential Manager protects
+              provider credentials. Your private rituals are not a product.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section integrations" id="integrations">
+        <div class="section-heading">
+          <span>Health, without the warehouse</span>
+          <h2>Bring useful summaries.<br />Leave the raw life with you.</h2>
+        </div>
+        <div class="provider-list">
+          <article>
+            <div class="provider apple">●</div>
+            <div><strong>Apple Health</strong><span>ZIP and XML export import</span></div>
+            <i>Available</i>
+          </article>
+          <article>
+            <div class="provider strava">⌁</div>
+            <div><strong>Strava</strong><span>Personal OAuth and activity sync</span></div>
+            <i>Available</i>
+          </article>
+          <article>
+            <div class="provider files">↥</div>
+            <div><strong>CSV + JSON</strong><span>Universal local record import</span></div>
+            <i>Available</i>
+          </article>
+          <article class="community">
+            <div class="provider more">＋</div>
+            <div><strong>Fitbit · Oura · WHOOP</strong><span>Provider contract ready for contributors</span></div>
+            <i>Open</i>
+          </article>
+        </div>
+      </section>
+
+      <section class="open-source">
+        <div>
+          <span class="eyebrow"><i></i> MIT licensed</span>
+          <h2>Use it. Fork it.<br /><em>Make it better.</em></h2>
+        </div>
+        <div class="open-copy">
+          <p>
+            GridKin is an invitation, not a finished opinion. Add a provider,
+            tune an interaction, translate it, or turn the idea into something
+            wonderfully specific.
+          </p>
+          <a class="button primary" href="https://github.com/ArtMoreno/gridkin">
+            Explore on GitHub
+          </a>
+        </div>
+      </section>
+
+      <section class="support">
+        <img src="assets/gridkin-mark.png" alt="" />
+        <div>
+          <h2>Keep the grid glowing.</h2>
+          <p>If GridKin helps you show up, you can support its continued development.</p>
+        </div>
+        <a class="coffee" href="https://buymeacoffee.com/arturom">Buy me a coffee <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wordmark">
+        <img src="assets/gridkin-mark.png" alt="" />
+        <span>GRIDKIN</span>
+      </div>
+      <p>Built openly by Arturo Moreno · MIT License</p>
+      <div>
+        <a href="https://github.com/ArtMoreno/gridkin">Source</a>
+        <a href="https://github.com/ArtMoreno/gridkin/issues">Issues</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://buymeacoffee.com/arturom">Support</a>
+      </div>
+    </footer>
+  </body>
+</html>

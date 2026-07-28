@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="GridKin privacy policy and local data practices."
+    />
+    <meta name="theme-color" content="#181c1f" />
+    <title>Privacy — GridKin</title>
+    <link rel="icon" type="image/png" href="assets/gridkin-mark.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="wordmark" href="./" aria-label="GridKin home">
+        <img src="assets/gridkin-mark.png" alt="" />
+        <span>GRIDKIN</span>
+      </a>
+      <nav aria-label="Privacy navigation">
+        <a href="./">Home</a>
+        <a href="https://github.com/ArtMoreno/gridkin">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="legal-page">
+      <div class="eyebrow"><i></i> Effective July 28, 2026</div>
+      <h1>Privacy should be<br /><span>the default.</span></h1>
+
+      <section class="legal-intro">
+        <p>
+          GridKin is a local-first desktop application. It has no GridKin account
+          system, advertising, analytics, telemetry, or cloud database. The
+          maintainer does not receive your tracker entries or imported health
+          records.
+        </p>
+      </section>
+
+      <section>
+        <h2>Information stored locally</h2>
+        <p>GridKin may store the following information on your Windows device:</p>
+        <ul>
+          <li>custom tracker definitions and daily entries;</li>
+          <li>manual activity entries and streak calculations;</li>
+          <li>cached GitHub contribution summaries;</li>
+          <li>normalized summaries imported from Apple Health, CSV, or JSON;</li>
+          <li>normalized Strava activity summaries; and</li>
+          <li>application preferences and window state.</li>
+        </ul>
+        <p>
+          These records are stored in a local SQLite database associated with
+          the application.
+        </p>
+      </section>
+
+      <section>
+        <h2>Credentials</h2>
+        <p>
+          GitHub and Strava credentials are stored through Windows Credential
+          Manager. They are not stored in the GridKin SQLite database or sent to
+          the project maintainer.
+        </p>
+      </section>
+
+      <section>
+        <h2>Network connections</h2>
+        <p>
+          GridKin connects to a third-party service only when needed for a
+          feature you configure:
+        </p>
+        <ul>
+          <li>GitHub, to retrieve contribution data for the account you enter;</li>
+          <li>Strava, to authorize and retrieve activities for your account; and</li>
+          <li>
+            an optional stateless OAuth relay, when a community build enables
+            hosted provider authorization.
+          </li>
+        </ul>
+        <p>
+          Those services process data under their own privacy policies. Apple
+          Health ZIP/XML files and universal CSV/JSON files are parsed locally
+          and are not uploaded by GridKin.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data sharing and sale</h2>
+        <p>
+          GridKin does not sell, rent, share, or use personal data for
+          advertising. The project contains no third-party advertising or
+          behavioral analytics SDK.
+        </p>
+      </section>
+
+      <section>
+        <h2>Control and deletion</h2>
+        <p>
+          You can disconnect providers and delete their imported records from
+          the Integrations panel. Other records remain on your device until you
+          delete them or remove the application's local data. Windows installer
+          removal may leave local application data in place so an upgrade or
+          reinstall can restore it.
+        </p>
+      </section>
+
+      <section>
+        <h2>Security and questions</h2>
+        <p>
+          Report sensitive security concerns through
+          <a href="https://github.com/ArtMoreno/gridkin/security/advisories/new"
+            >GitHub private vulnerability reporting</a
+          >. General questions can be opened in the
+          <a href="https://github.com/ArtMoreno/gridkin/issues">public issue tracker</a>.
+        </p>
+      </section>
+
+      <a class="button secondary legal-back" href="./">← Back to GridKin</a>
+    </main>
+
+    <footer>
+      <div class="wordmark">
+        <img src="assets/gridkin-mark.png" alt="" />
+        <span>GRIDKIN</span>
+      </div>
+      <p>Local-first · Open source · MIT licensed</p>
+      <div>
+        <a href="./">Home</a>
+        <a href="https://github.com/ArtMoreno/gridkin">Source</a>
+      </div>
+    </footer>
+  </body>
+</html>

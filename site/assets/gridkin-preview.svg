@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">GridKin desktop app preview</title>
+  <desc id="desc">A dark Windows desktop widget with GitHub, movement, and deep work yearly heatmaps.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#222a27"/>
+      <stop offset=".48" stop-color="#171b1e"/>
+      <stop offset="1" stop-color="#20221e"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#242a2d"/>
+      <stop offset="1" stop-color="#1b2022"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="35" stdDeviation="30" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <filter id="greenGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="19" height="17" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" x=".5" y=".5" rx="2.5" fill="#2a3033" stroke="#363d40" stroke-width=".6"/>
+    </pattern>
+    <pattern id="microGrid" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" rx="1.5" fill="#303638"/>
+    </pattern>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; }
+      .label { fill: #758187; font-size: 13px; }
+      .month { fill: #6f7e84; font-size: 12px; }
+      .heading { fill: #f0f3f2; font-size: 21px; font-weight: 650; }
+      .metric { fill: #9ba7ac; font-size: 13px; }
+      .g1 { fill: #12432f; stroke: #1d5a40; }
+      .g2 { fill: #1f7450; stroke: #2a855f; }
+      .g3 { fill: #31a774; stroke: #48b987; }
+      .g4 { fill: #59d99c; stroke: #82e8b5; }
+      .o1 { fill: #583b18; stroke: #704d20; }
+      .o2 { fill: #8d5b1d; stroke: #a46c25; }
+      .o3 { fill: #c67e24; stroke: #dc9235; }
+      .o4 { fill: #ffae42; stroke: #ffc36c; }
+      .p1 { fill: #3a2358; stroke: #4f2e78; }
+      .p2 { fill: #62358b; stroke: #75439e; }
+      .p3 { fill: #8b4fbc; stroke: #a264ce; }
+      .p4 { fill: #bd78e8; stroke: #d695f5; }
+      .active { stroke-width: .8; rx: 2.5; width: 12px; height: 12px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="920" rx="38" fill="url(#backdrop)"/>
+  <circle cx="1290" cy="170" r="260" fill="#245943" opacity=".16"/>
+  <circle cx="270" cy="750" r="270" fill="#7b531e" opacity=".09"/>
+  <g opacity=".22"><rect x="0" y="0" width="1600" height="920" fill="url(#microGrid)"/></g>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="60" width="1370" height="800" rx="18" fill="#121617" stroke="#4b5559" stroke-width="2"/>
+    <rect x="117" y="62" width="1366" height="796" rx="16" fill="url(#window)"/>
+
+    <path d="M117 78a16 16 0 0 1 16-16h1334a16 16 0 0 1 16 16v62H117z" fill="#272d30"/>
+    <path d="M117 140h1366" stroke="#3b4347"/>
+
+    <g transform="translate(145 84)">
+      <rect width="36" height="36" rx="9" fill="#111516" stroke="#394247"/>
+      <g transform="translate(7 7)">
+        <rect x="0" y="0" width="5" height="5" rx="1.3" fill="#293033"/>
+        <rect x="8" y="0" width="5" height="5" rx="1.3" fill="#1f7450"/>
+        <rect x="16" y="0" width="5" height="5" rx="1.3" fill="#293033"/>
+        <rect x="0" y="8" width="5" height="5" rx="1.3" fill="#293033"/>
+        <rect x="8" y="8" width="5" height="5" rx="1.3" fill="#31a774"/>
+        <rect x="16" y="8" width="5" height="5" rx="1.3" fill="#293033"/>
+        <rect x="0" y="16" width="5" height="5" rx="1.3" fill="#293033"/>
+        <rect x="8" y="16" width="5" height="5" rx="1.3" fill="#59d99c"/>
+        <rect x="16" y="16" width="5" height="5" rx="1.3" fill="#ffae42"/>
+      </g>
+    </g>
+    <text x="198" y="108" fill="#f1f4f3" font-size="17" font-weight="750" letter-spacing="2.2">GRIDKIN</text>
+
+    <g transform="translate(1085 84)">
+      <rect width="112" height="36" rx="6" fill="#2a3033" stroke="#495359"/>
+      <path d="M16 18l4 4 8-9M16 10h3M16 28h3M35 11h48M35 19h48M35 27h36" fill="none" stroke="#a9b4b8" stroke-width="1.7"/>
+      <text x="58" y="23" text-anchor="middle" fill="#dce2e1" font-size="12">Check in</text>
+      <circle cx="138" cy="18" r="4" fill="#59d99c"/>
+      <path d="M168 10v16M160 18h16M201 11l14 14M215 11l-14 14M241 11v14M234 18h14" stroke="#8d999e" stroke-width="1.7"/>
+    </g>
+
+    <g transform="translate(0 0)">
+      <text class="heading" x="155" y="181">GitHub</text>
+      <text class="metric" x="1405" y="181" text-anchor="end">426 contributions</text>
+      <text class="metric" x="155" y="203">Synced today</text>
+      <text class="month" x="285" y="224">Aug</text>
+      <text class="month" x="385" y="224">Sep</text>
+      <text class="month" x="485" y="224">Oct</text>
+      <text class="month" x="585" y="224">Nov</text>
+      <text class="month" x="685" y="224">Dec</text>
+      <text class="month" x="785" y="224">Jan</text>
+      <text class="month" x="885" y="224">Feb</text>
+      <text class="month" x="985" y="224">Mar</text>
+      <text class="month" x="1085" y="224">Apr</text>
+      <text class="month" x="1185" y="224">May</text>
+      <text class="month" x="1285" y="224">Jun</text>
+      <text class="month" x="1375" y="224">Jul</text>
+      <text class="label" x="155" y="260">Mon</text>
+      <text class="label" x="155" y="294">Wed</text>
+      <text class="label" x="155" y="328">Fri</text>
+      <rect x="220" y="238" width="1178" height="119" fill="url(#grid)"/>
+      <g transform="translate(220 238)">
+        <rect class="active g1" x="38" y="34"/><rect class="active g2" x="57" y="51"/><rect class="active g3" x="76" y="17"/>
+        <rect class="active g1" x="114" y="68"/><rect class="active g4" x="133" y="51" filter="url(#greenGlow)"/>
+        <rect class="active g2" x="190" y="17"/><rect class="active g3" x="209" y="34"/><rect class="active g2" x="228" y="68"/>
+        <rect class="active g1" x="285" y="85"/><rect class="active g4" x="304" y="34" filter="url(#greenGlow)"/>
+        <rect class="active g3" x="323" y="51"/><rect class="active g2" x="361" y="17"/>
+        <rect class="active g1" x="437" y="68"/><rect class="active g3" x="456" y="85"/>
+        <rect class="active g2" x="513" y="34"/><rect class="active g4" x="532" y="51" filter="url(#greenGlow)"/>
+        <rect class="active g1" x="608" y="17"/><rect class="active g3" x="627" y="34"/><rect class="active g2" x="646" y="68"/>
+        <rect class="active g4" x="722" y="85" filter="url(#greenGlow)"/><rect class="active g2" x="741" y="51"/>
+        <rect class="active g1" x="798" y="34"/><rect class="active g3" x="817" y="68"/>
+        <rect class="active g2" x="874" y="17"/><rect class="active g4" x="893" y="34" filter="url(#greenGlow)"/>
+        <rect class="active g1" x="969" y="85"/><rect class="active g3" x="988" y="51"/>
+        <rect class="active g2" x="1045" y="34"/><rect class="active g3" x="1064" y="51"/><rect class="active g4" x="1083" y="68" filter="url(#greenGlow)"/>
+        <rect class="active g2" x="1121" y="34"/><rect class="active g4" x="1140" y="17" filter="url(#greenGlow)"/>
+      </g>
+    </g>
+
+    <path d="M117 378h1366" stroke="#343c40"/>
+
+    <g transform="translate(0 211)">
+      <circle cx="162" cy="180" r="5" fill="#ffae42"/>
+      <text class="heading" x="178" y="187">Movement</text>
+      <text class="metric" x="1405" y="187" text-anchor="end">18-day streak</text>
+      <text class="metric" x="155" y="209">Apple Health + Strava</text>
+      <text class="month" x="285" y="230">Aug</text><text class="month" x="385" y="230">Sep</text>
+      <text class="month" x="485" y="230">Oct</text><text class="month" x="585" y="230">Nov</text>
+      <text class="month" x="685" y="230">Dec</text><text class="month" x="785" y="230">Jan</text>
+      <text class="month" x="885" y="230">Feb</text><text class="month" x="985" y="230">Mar</text>
+      <text class="month" x="1085" y="230">Apr</text><text class="month" x="1185" y="230">May</text>
+      <text class="month" x="1285" y="230">Jun</text><text class="month" x="1375" y="230">Jul</text>
+      <text class="label" x="155" y="266">Mon</text><text class="label" x="155" y="300">Wed</text><text class="label" x="155" y="334">Fri</text>
+      <rect x="220" y="244" width="1178" height="119" fill="url(#grid)"/>
+      <g transform="translate(220 244)">
+        <rect class="active o1" x="19" y="17"/><rect class="active o2" x="38" y="34"/><rect class="active o3" x="57" y="51"/>
+        <rect class="active o4" x="95" y="68"/><rect class="active o2" x="152" y="34"/><rect class="active o3" x="171" y="51"/>
+        <rect class="active o1" x="228" y="85"/><rect class="active o4" x="247" y="51"/>
+        <rect class="active o2" x="304" y="17"/><rect class="active o3" x="323" y="34"/><rect class="active o4" x="342" y="51"/>
+        <rect class="active o1" x="418" y="68"/><rect class="active o2" x="437" y="85"/>
+        <rect class="active o3" x="494" y="34"/><rect class="active o4" x="513" y="51"/>
+        <rect class="active o2" x="589" y="17"/><rect class="active o3" x="608" y="34"/>
+        <rect class="active o1" x="665" y="68"/><rect class="active o4" x="684" y="85"/>
+        <rect class="active o2" x="760" y="51"/><rect class="active o3" x="779" y="68"/>
+        <rect class="active o4" x="855" y="34"/><rect class="active o2" x="874" y="51"/>
+        <rect class="active o1" x="950" y="17"/><rect class="active o3" x="969" y="34"/>
+        <rect class="active o2" x="1026" y="68"/><rect class="active o4" x="1045" y="85"/>
+        <rect class="active o2" x="1083" y="51"/><rect class="active o3" x="1102" y="68"/>
+        <rect class="active o4" x="1121" y="17"/><rect class="active o4" x="1140" y="34"/>
+      </g>
+    </g>
+
+    <path d="M117 589h1366" stroke="#343c40"/>
+
+    <g transform="translate(0 422)">
+      <circle cx="162" cy="180" r="5" fill="#bd78e8"/>
+      <text class="heading" x="178" y="187">Deep work</text>
+      <text class="metric" x="1405" y="187" text-anchor="end">12-day streak</text>
+      <text class="metric" x="155" y="209">Goal: 90 minutes</text>
+      <text class="month" x="285" y="230">Aug</text><text class="month" x="385" y="230">Sep</text>
+      <text class="month" x="485" y="230">Oct</text><text class="month" x="585" y="230">Nov</text>
+      <text class="month" x="685" y="230">Dec</text><text class="month" x="785" y="230">Jan</text>
+      <text class="month" x="885" y="230">Feb</text><text class="month" x="985" y="230">Mar</text>
+      <text class="month" x="1085" y="230">Apr</text><text class="month" x="1185" y="230">May</text>
+      <text class="month" x="1285" y="230">Jun</text><text class="month" x="1375" y="230">Jul</text>
+      <text class="label" x="155" y="266">Mon</text><text class="label" x="155" y="300">Wed</text><text class="label" x="155" y="334">Fri</text>
+      <rect x="220" y="244" width="1178" height="119" fill="url(#grid)"/>
+      <g transform="translate(220 244)">
+        <rect class="active p2" x="57" y="17"/><rect class="active p3" x="76" y="34"/>
+        <rect class="active p1" x="152" y="68"/><rect class="active p4" x="171" y="85"/>
+        <rect class="active p2" x="266" y="34"/><rect class="active p3" x="285" y="51"/>
+        <rect class="active p1" x="361" y="17"/><rect class="active p4" x="380" y="34"/>
+        <rect class="active p2" x="456" y="68"/><rect class="active p3" x="475" y="85"/>
+        <rect class="active p1" x="551" y="51"/><rect class="active p4" x="570" y="68"/>
+        <rect class="active p2" x="665" y="17"/><rect class="active p3" x="684" y="34"/>
+        <rect class="active p1" x="760" y="68"/><rect class="active p4" x="779" y="85"/>
+        <rect class="active p2" x="855" y="34"/><rect class="active p3" x="874" y="51"/>
+        <rect class="active p1" x="950" y="17"/><rect class="active p4" x="969" y="34"/>
+        <rect class="active p2" x="1026" y="68"/><rect class="active p3" x="1045" y="85"/>
+        <rect class="active p2" x="1083" y="17"/><rect class="active p3" x="1102" y="34"/>
+        <rect class="active p4" x="1121" y="51"/><rect class="active p4" x="1140" y="68"/>
+      </g>
+    </g>
+
+    <path d="M117 800h1366" stroke="#3b4347"/>
+    <g transform="translate(150 822)">
+      <circle cx="3" cy="3" r="2" fill="#738087"/><circle cx="11" cy="3" r="2" fill="#738087"/><circle cx="19" cy="3" r="2" fill="#738087"/>
+      <text x="31" y="8" fill="#8d999e" font-size="12">Trackers</text>
+      <path d="M135 5c-8-8-16 3 0 14 16-11 8-22 0-14z" fill="none" stroke="#8d999e" stroke-width="1.3"/>
+      <text x="151" y="8" fill="#8d999e" font-size="12">Integrations</text>
+      <text x="1255" y="8" text-anchor="end" fill="#6f7c81" font-size="12">Stored locally</text>
+    </g>
+  </g>
+</svg>

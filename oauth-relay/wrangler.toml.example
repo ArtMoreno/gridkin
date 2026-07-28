@@ -1,0 +1,11 @@
+name = "gridkin-oauth"
+main = "src/index.ts"
+compatibility_date = "2026-07-27"
+
+[vars]
+PUBLIC_BASE_URL = "https://auth.example.com"
+STRAVA_CLIENT_ID = "replace-with-client-id"
+
+# Add secrets with:
+# npx wrangler secret put STRAVA_CLIENT_SECRET
+# npx wrangler secret put STATE_SECRET

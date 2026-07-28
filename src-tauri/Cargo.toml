@@ -1,0 +1,39 @@
+[package]
+name = "gridkin"
+version = "0.3.0"
+description = "GridKin - a compact desktop contribution-grid activity widget"
+authors = ["Arturo Moreno"]
+edition = "2021"
+
+[lib]
+# The `_lib` suffix keeps the lib name distinct from the bin name (Windows).
+# Desktop-only build: link the lib as an rlib into the .exe. The mobile-oriented
+# `cdylib`/`staticlib` targets are omitted because the MinGW (gnu) linker hits an
+# "export ordinal too large" error building the DLL, and desktop never needs it.
+name = "gridkin_lib"
+crate-type = ["lib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-opener = "2"
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-window-state = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Native TLS uses Windows SChannel, keeping the desktop build self-contained.
+reqwest = { version = "0.12", default-features = false, features = ["json", "native-tls"] }
+keyring = { version = "3", features = ["windows-native"] }
+tauri-plugin-dialog = "2"
+quick-xml = "0.38"
+zip = { version = "4", default-features = false, features = ["deflate"] }
+chrono = { version = "0.4", features = ["serde"] }
+url = "2"
+csv = "1"
+tokio = { version = "1", features = ["time"] }
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-single-instance = "2"

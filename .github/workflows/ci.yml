@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install frontend dependencies
+        run: npm ci
+      - name: Validate frontend
+        run: npm run check
+      - name: Check Rust
+        working-directory: src-tauri
+        run: cargo check
+      - name: Install relay dependencies
+        working-directory: oauth-relay
+        run: npm ci
+      - name: Check OAuth relay
+        working-directory: oauth-relay
+        run: npm run typecheck
