@@ -9,6 +9,7 @@ lerna-debug.log*
 
 node_modules
 dist
+/store/out/
 dist-ssr
 coverage
 src-tauri/target
